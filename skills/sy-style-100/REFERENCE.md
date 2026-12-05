@@ -1,6 +1,6 @@
 # sy-style-100 · 通读清单（风格索引 + 可复用技法）
 
-> 仓库作者：肖雄 XIAOXIONG · MIT。本机安装位置：`C:\Users\85852\.trae-cn\skills\sy-style-100`
+> 仓库作者：肖雄 XIAOXIONG · MIT。本机安装位置：`%USERPROFILE%\.trae-cn\skills\sy-style-100`
 > 本文基于源码通读整理，行号均指该安装路径下的文件。
 
 ---
