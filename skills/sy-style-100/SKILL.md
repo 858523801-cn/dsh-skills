@@ -17,7 +17,7 @@ description: 用纯代码（Canvas / WebGL / 光线步进 3D）做商用水准�
 
 > 已通读（2026-12-04）：20+20 个场景、60 条行业片、18 个 lib、comp/audio 全部、`make.js`/`render.js`、vol2 的调度与信息卡。除二进制素材与自动生成的 `cues.json` 外，源码已全部读过。
 
-> **DSH 安装说明（2026-12-05）**：本技能目录只放文档快照（`SKILL.md`、`KNOWLEDGE.md`、`REFERENCE.md`、`notes/`），可以直接按相对路径读；**可运行的仓库本体**（`styles/`、`vol2/`、`industry/`、`lib/`、`comp/`、`audio/`、`out/`、`.tools`、`.venv`、`node_modules`）在 `%USERPROFILE%\.trae-cn\skills\sy-style-100`。下面所有出片命令都用 `$S` 指向该路径，不要在技能目录里执行。仓库更新后，把 `KNOWLEDGE.md`/`REFERENCE.md`/`notes/` 重新复制过来即可。
+> **DSH 安装说明（2026-12-05）**：本技能目录只放文档快照（`SKILL.md`、`KNOWLEDGE.md`、`REFERENCE.md`、`notes/`），可以直接按相对路径读；**可运行的仓库本体**（`styles/`、`vol2/`、`industry/`、`lib/`、`comp/`、`audio/`、`out/`、`.tools`、`.venv`、`node_modules`）在 `C:\Users\85852\.trae-cn\skills\sy-style-100`。下面所有出片命令都用 `$S` 指向该路径，不要在技能目录里执行。仓库更新后，把 `KNOWLEDGE.md`/`REFERENCE.md`/`notes/` 重新复制过来即可。
 
 ## 〇、运行方式（与当前项目无关）
 
